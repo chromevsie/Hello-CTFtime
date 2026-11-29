@@ -402,7 +402,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://eyesopensecurity.com/ctf-briefing.html",
         "比赛标志": "https://ctftime.org/media/events/Template_Speaker_-_2026_4.png",
-        "比赛权重": "0",
+        "比赛权重": "25.00",
         "赛事主办": "EyesOpen_Security (https://ctftime.org/team/200580)",
         "比赛ID": "847",
         "比赛状态": "past"

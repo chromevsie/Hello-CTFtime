@@ -320,7 +320,7 @@
                 **比赛名称** : [EyesOpenCTF 7th edition](https://eyesopensecurity.com/ctf-briefing.html)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-11-20 18:00:00 - 2026-11-22 18:00:00 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 25.00  
                 **赛事主办** : EyesOpen_Security (https://ctftime.org/team/200580)  
                 **添加日历** : https://ctftime.org/event/3419.ics  
                 
