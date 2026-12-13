@@ -8,6 +8,15 @@ comments: true
 
 
 ## 国际赛事
+??? Quote "[SecurITy Challenge - VianuCTF 2026 Qualifiers](https://vianuhack.club/)"  
+    [![](https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png){ width="200" align=left }](https://vianuhack.club/)  
+    **比赛名称** : [SecurITy Challenge - VianuCTF 2026 Qualifiers](https://vianuhack.club/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-12 18:00:00 - 2026-12-13 18:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : vianu_hack (https://ctftime.org/team/379530)  
+    **添加日历** : https://ctftime.org/event/3524.ics  
+    
 ??? Quote "[OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)"  
     [![](https://ctftime.org){ width="200" align=left }](https://www.oteria-cyber-cup.fr/)  
     **比赛名称** : [OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)  
@@ -35,6 +44,15 @@ comments: true
     **赛事主办** : SanguineChameleon (https://ctftime.org/team/453781)  
     **添加日历** : https://ctftime.org/event/3498.ics  
     
+??? Quote "[niteCTF 2026](https://nitectf.cryptonitemit.in/)"  
+    [![](https://ctftime.org/media/events/nitectf_logo.png){ width="200" align=left }](https://nitectf.cryptonitemit.in/)  
+    **比赛名称** : [niteCTF 2026](https://nitectf.cryptonitemit.in/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8  
+    **比赛权重** : 59.00  
+    **赛事主办** : Cryptonite (https://ctftime.org/team/62713)  
+    **添加日历** : https://ctftime.org/event/3367.ics  
+    
 ??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
     [![](https://ctftime.org){ width="200" align=left }](https://ctf.openpandora.tech/)  
     **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
@@ -58,7 +76,7 @@ comments: true
     **比赛名称** : [x3CTF 2026](https://x3c.tf/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-12-05 02:00:00 - 2026-12-07 02:00:00 UTC+8  
-    **比赛权重** : 0  
+    **比赛权重** : 24.45  
     **赛事主办** : x3CTF (https://ctftime.org/team/309820)  
     **添加日历** : https://ctftime.org/event/3450.ics  
     
@@ -67,7 +85,7 @@ comments: true
     **比赛名称** : [TUCTF 2026](https://tuctf.com/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-12-04 18:00:00 - 2026-12-07 02:00:00 UTC+8  
-    **比赛权重** : 0  
+    **比赛权重** : 30.27  
     **赛事主办** : ascii overflow (https://ctftime.org/team/15360)  
     **添加日历** : https://ctftime.org/event/3518.ics  
     
@@ -889,22 +907,4 @@ comments: true
     **比赛权重** : 0.00  
     **赛事主办** : Sunway Cybersecurity Club (https://ctftime.org/team/441392)  
     **添加日历** : https://ctftime.org/event/3389.ics  
-    
-??? Quote "[TFC CTF 2026](https://ctf.thefewchosen.com/)"  
-    [![](https://ctftime.org/media/events/discord_logo_big.png){ width="200" align=left }](https://ctf.thefewchosen.com/)  
-    **比赛名称** : [TFC CTF 2026](https://ctf.thefewchosen.com/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-09-05 18:00:00 - 2026-09-06 18:00:00 UTC+8  
-    **比赛权重** : 77.08  
-    **赛事主办** : The Few Chosen (https://ctftime.org/team/140885)  
-    **添加日历** : https://ctftime.org/event/3344.ics  
-    
-??? Quote "[NNS CTF 2026](https://nnsc.tf/)"  
-    [![](https://ctftime.org/media/events/Logo_D_1.png){ width="200" align=left }](https://nnsc.tf/)  
-    **比赛名称** : [NNS CTF 2026](https://nnsc.tf/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-09-05 00:00:00 - 2026-09-07 00:00:00 UTC+8  
-    **比赛权重** : 25.00  
-    **赛事主办** : Norske Nøkkelsnikere (https://ctftime.org/team/222749)  
-    **添加日历** : https://ctftime.org/event/3097.ics  
     
